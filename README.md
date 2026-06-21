@@ -16,11 +16,17 @@ npm install
 npm run dev
 ```
 
-3. Acesse o endereço mostrado no terminal, normalmente `http://localhost:5173`.
+3. O navegador deve abrir automaticamente. Se não abrir, acesse o endereço mostrado no terminal, normalmente `http://127.0.0.1:5173`.
 
-No Windows, você também pode abrir o arquivo `iniciar-portifolio.bat`. Deixe a janela aberta enquanto estiver visualizando o portfólio no navegador.
+Você também pode usar:
 
-Se não quiser usar servidor local, gere a versão final com `npm run build` e abra o arquivo `dist/index.html` diretamente no navegador.
+```bash
+npm start
+```
+
+No Windows, você também pode abrir o arquivo `iniciar-portifolio.bat`. Ele abre o endereço correto automaticamente. Deixe a janela aberta enquanto estiver visualizando o portfólio no navegador.
+
+Evite abrir `dist/index.html` diretamente durante o desenvolvimento. Para ver o React funcionando corretamente, use `npm run dev` e acesse `http://127.0.0.1:5173`.
 
 ## Como fazer deploy
 
