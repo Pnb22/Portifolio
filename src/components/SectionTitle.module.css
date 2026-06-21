@@ -1,0 +1,26 @@
+.titleBlock {
+  max-width: 820px;
+  margin-bottom: 32px;
+}
+
+.titleBlock span {
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.titleBlock h2 {
+  max-width: 740px;
+  margin: 10px 0 0;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.05;
+}
+
+.titleBlock p {
+  max-width: 680px;
+  margin: 16px 0 0;
+  color: var(--section-muted, var(--color-muted));
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
