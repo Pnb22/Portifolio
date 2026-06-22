@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-3. O navegador deve abrir automaticamente. Se não abrir, acesse o endereço mostrado no terminal, normalmente `http://127.0.0.1:5173`.
+3. O navegador deve abrir automaticamente. Se não abrir, acesse o endereço mostrado no terminal. O Vite pode usar `http://127.0.0.1:5173` ou uma porta próxima, como `http://127.0.0.1:5174`.
 
 Você também pode usar:
 
@@ -24,7 +24,7 @@ Você também pode usar:
 npm start
 ```
 
-No Windows, você também pode abrir o arquivo `iniciar-portifolio.bat`. Ele abre o endereço correto automaticamente. Deixe a janela aberta enquanto estiver visualizando o portfólio no navegador.
+No Windows, você também pode abrir o arquivo `iniciar-portifolio.bat`. Ele inicia o servidor e o Vite deve abrir automaticamente o endereço correto. Deixe a janela aberta enquanto estiver visualizando o portfólio no navegador.
 
 Evite abrir `dist/index.html` diretamente durante o desenvolvimento. Para ver o React funcionando corretamente, use `npm run dev` e acesse `http://127.0.0.1:5173`.
 
@@ -41,6 +41,18 @@ Você pode publicar gratuitamente pela Vercel, Netlify ou GitHub Pages.
 5. Publique o projeto.
 
 Link online: adicione aqui o endereço gerado após o deploy.
+
+## Deploy (exemplo)
+
+Após publicar, cole aqui o link da versão online. Exemplo:
+
+https://seu-usuario.vercel.app
+
+## Resumo dos projetos incluídos
+
+- Portfólio Online — página criada com React para apresentar seu trabalho.
+- Gerenciador de Tarefas — app para gerenciar tarefas, filtros e estado.
+- Dashboard de Estudos — painel com indicadores e cards responsivos.
 
 ## Projetos apresentados
 
