@@ -5,8 +5,9 @@ import styles from './Hero.module.css';
 export default function Hero() {
   return (
     <section id="inicio" className={styles.hero}>
+      <div className={styles.overlay} />
       <div className={styles.content}>
-        <p className={styles.kicker}>{profile.role}</p>
+        <span className={styles.kicker}>{profile.role}</span>
         <h1>{profile.name}</h1>
         <p className={styles.summary}>{profile.summary}</p>
 
@@ -23,14 +24,6 @@ export default function Hero() {
             <Mail size={18} aria-hidden="true" />
             E-mail
           </a>
-        </div>
-      </div>
-
-      <div className={styles.panel} aria-label="Resumo profissional">
-        <img src={profile.avatar} alt={`Foto de ${profile.name}`} />
-        <div>
-          <span>Foco atual</span>
-          <strong>React, componentes e interfaces responsivas</strong>
         </div>
       </div>
     </section>
